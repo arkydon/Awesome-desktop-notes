@@ -56,6 +56,7 @@ It helps to organize your files and folders with tags and colors.
 * [Foam](https://foambubble.github.io/) - Personal knowledge management and sharing system inspired by Roam Research, built on Visual Studio Code and GitHub.
 * [Calculist](https://calculist.io/) - the open source thinking tool for problem solvers.
 * [Trilium notes](https://github.com/zadam/trilium) - Powerfull app focused on building personal knowledge base. WYSIWYG.
+* [Knovum](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace — connect what you know, create what's next. MIT, macOS and Windows.
 
 #### Terminal
 * [nb](https://github.com/xwmx/nb) - CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning & syncing, Pandoc conversion, + more, in a single portable script.
